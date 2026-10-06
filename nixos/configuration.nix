@@ -4,16 +4,17 @@
   imports = [
   ./hardware-configuration.nix
   ];
-
+  
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-
+  
   # Enable SSH
   programs.ssh.startAgent = true;
 
   # Enable Zsh and set it as default
   programs.zsh = {
   enable = true;
+  enableAutosuggestions = true;
   interactiveShellInit = ''
     source ${pkgs.zsh-powerlevel10k}/share/zsh-powerlevel10k/powerlevel10k.zsh-theme
     [[ -f ~/.p10k.zsh ]] && source ~/.p10k.zsh
@@ -29,7 +30,7 @@
   pulse.enable = true;
   jack.enable = true;
   };
-
+ 
   services.printing.enable = true; # CUPS for printers
   hardware.bluetooth.enable = true; # Bluetooth support
 
@@ -42,7 +43,7 @@
   time.timeZone = "Europe/Paris";
   networking.hostName = "nixos";
   networking.networkmanager.enable = true;
-
+  
   # Set language and keyboard
   services.xserver.xkb = {
     layout = "fr";
@@ -85,7 +86,7 @@
     dates = "weekly";
     options = "--delete-older-than 7d";
     };
-
+  
   system.copySystemConfiguration = true;
 
   system.stateVersion = "25.11";
