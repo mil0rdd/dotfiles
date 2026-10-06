@@ -66,6 +66,7 @@
     gimp
     openjdk25
     zsh-powerlevel10k
+    fastfetch
     ];
 
   # Define user 'zed' with superuser (wheel) privileges
