@@ -9,7 +9,14 @@
   boot.loader.efi.canTouchEfiVariables = true;
 
   # Enable Zsh and set it as default
-  programs.zsh.enable = true;
+  programs.zsh = {
+  enable = true;
+  interactiveShellInit = ''
+    source ${pkgs.zsh-powerlevel10k}/share/zsh-powerlevel10k/powerlevel10k.zsh-theme
+    [[ -f ~/.p10k.zsh ]] && source ~/.p10k.zsh
+  '';
+  };
+
   users.defaultUserShell = pkgs.zsh;
 
   services.pipewire = {
