@@ -7,6 +7,9 @@
   
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
+  
+  # Enable SSH
+  programs.ssh.startAgent = true;
 
   # Enable Zsh and set it as default
   programs.zsh = {
@@ -53,6 +56,7 @@
   # Install requested packages
   environment.systemPackages = with pkgs; [
     librewolf
+    git
     btop
     alacritty
     arduino-ide
