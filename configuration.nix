@@ -58,7 +58,7 @@
     vim
     gimp
     openjdk25
-    modrinth-app
+    zsh-powerlevel10k
     ];
 
   # Define user 'zed' with superuser (wheel) privileges
