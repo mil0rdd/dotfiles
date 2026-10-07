@@ -74,6 +74,8 @@
     zsh-powerlevel10k
     fastfetch
     localsend
+    rustup
+    wine
     ];
 
   # Define user 'zed' with superuser (wheel) privileges
