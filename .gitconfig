@@ -1,8 +1,9 @@
 [user]
-	email = gabrielhoules@protonmail.com
-	name = mil0rdd
+    email = gabrielhoules@protonmail.com
+    name = mil0rdd
 [core]
     pager = delta
+    editor = "nvim"
 
 [interactive]
     diffFilter = delta --color-only
