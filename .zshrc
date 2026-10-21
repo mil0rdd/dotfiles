@@ -27,3 +27,7 @@ compinit
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 alias la="ls -A"
+
+mkcd() {
+  mkdir -p "$1" && cd "$1"
+}

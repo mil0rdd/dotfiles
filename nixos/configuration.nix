@@ -34,11 +34,22 @@
   services.printing.enable = true; # CUPS for printers
   hardware.bluetooth.enable = true; # Bluetooth support
 
-  # Enable KDE Plasma and SDDM greeter
-  services.xserver.enable = true;
-  services.displayManager.sddm.enable = true;
-  services.desktopManager.plasma6.enable = true;
+  services.xserver = {
+    enable = true;
 
+    desktopManager = {
+      xterm.enable = false;
+    };
+   
+    windowManager.i3 = {
+      enable = true;
+      extraPackages = with pkgs; [
+        dmenu #application launcher most people use
+        i3status # gives you the default i3 status bar
+        i3blocks #if you are planning on using i3blocks over i3status
+     ];
+    };
+  };
   # Enable networking
   time.timeZone = "Europe/Paris";
   networking.hostName = "nixos";
@@ -58,6 +69,7 @@
   environment.systemPackages = with pkgs; [
     librewolf
     git
+    delta
     btop
     alacritty
     arduino-ide
@@ -72,7 +84,18 @@
     openjdk25
     zsh-powerlevel10k
     fastfetch
+    localsend
+    rustup
+    wine
+    nerd-fonts.fira-code
+    fira-code
     ];
+
+  # Fonts
+  fonts.fontconfig.enable = true;
+  fonts.packages = with pkgs; [
+  nerd-fonts.fira-code
+  ];
 
   # Define user 'zed' with superuser (wheel) privileges
   users.users.zed = {
