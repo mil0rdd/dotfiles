@@ -45,8 +45,8 @@
       enable = true;
       extraPackages = with pkgs; [
         dmenu #application launcher most people use
-        i3status # gives you the default i3 status bar
-        i3blocks #if you are planning on using i3blocks over i3status
+        i3status#status bar
+        i3lock-color#lock screen
      ];
     };
   };
@@ -59,7 +59,7 @@
   services.xserver.xkb = {
     layout = "fr";
   };
-  i18n.defaultLocale = "fr_FR.UTF-8";
+  i18n.defaultLocale = "en_US.UTF-8";
 
   # Open firewall port 53317 (TCP/UDP)
   networking.firewall.allowedTCPPorts = [ 53317 ];
@@ -83,12 +83,13 @@
     gimp
     openjdk25
     zsh-powerlevel10k
+    eza
     fastfetch
     localsend
     rustup
-    wine
     nerd-fonts.fira-code
     fira-code
+    feh
     ];
 
   # Fonts
