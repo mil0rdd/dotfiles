@@ -70,6 +70,7 @@
     librewolf
     git
     delta
+    tree
     btop
     alacritty
     arduino-ide
@@ -90,7 +91,11 @@
     nerd-fonts.fira-code
     fira-code
     feh
+    pamixer
+    flameshot
+    deezer-desktop
     ];
+
 
   # Fonts
   fonts.fontconfig.enable = true;
@@ -114,4 +119,6 @@
   system.copySystemConfiguration = true;
 
   system.stateVersion = "25.11";
+  
+  nixpkgs.config.allowUnfree = true;
 }
