@@ -30,6 +30,7 @@
   pulse.enable = true;
   jack.enable = true;
   };
+
  
   services.printing.enable = true; # CUPS for printers
   hardware.bluetooth.enable = true; # Bluetooth support
@@ -44,9 +45,13 @@
     windowManager.i3 = {
       enable = true;
       extraPackages = with pkgs; [
-        dmenu #application launcher most people use
-        i3status#status bar
-        i3lock-color#lock screen
+        dmenu #application launcher
+        i3blocks#status bar
+        i3lock-color#locker
+        pamixer#sound manager
+        xautolock#auto locker
+        brightnessctl#brightness manager
+
      ];
     };
   };
@@ -72,28 +77,24 @@
     delta
     tree
     btop
-    alacritty
+    kitty
     arduino-ide
     vscodium
     neovim
     prismlauncher
     libreoffice
     gimp
-    vlc
     vim
-    gimp
     openjdk25
     zsh-powerlevel10k
     eza
     fastfetch
     localsend
     rustup
-    nerd-fonts.fira-code
-    fira-code
     feh
-    pamixer
-    flameshot
-    deezer-desktop
+    mpv
+    kdePackages.dolphin
+    wine
     ];
 
 
@@ -120,5 +121,4 @@
 
   system.stateVersion = "25.11";
   
-  nixpkgs.config.allowUnfree = true;
 }
