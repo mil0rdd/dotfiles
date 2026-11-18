@@ -3,10 +3,16 @@
 {
   imports = [
   ./hardware-configuration.nix
+  <home-manager/nixos>
   ];
   
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
+
+  hardware.graphics = {
+      enable = true;
+      enable32Bit = true;
+  };
   
   # Enable SSH
   programs.ssh.startAgent = true;
@@ -51,7 +57,7 @@
         pamixer#sound manager
         xautolock#auto locker
         brightnessctl#brightness manager
-
+        xclip#clipboard
      ];
     };
   };
@@ -69,33 +75,27 @@
   # Open firewall port 53317 (TCP/UDP)
   networking.firewall.allowedTCPPorts = [ 53317 ];
   networking.firewall.allowedUDPPorts = [ 53317 ];
+ 
+  environment.variables.JAVA_HOME = "${pkgs.openjdk25}";
+
 
   # Install requested packages
   environment.systemPackages = with pkgs; [
-    librewolf
-    git
-    delta
-    tree
-    btop
     kitty
-    arduino-ide
-    vscodium
-    neovim
-    prismlauncher
     libreoffice
     gimp
-    vim
     openjdk25
-    zsh-powerlevel10k
-    eza
-    fastfetch
-    localsend
     rustup
     feh
-    mpv
     kdePackages.dolphin
     wine
-    ];
+    maven
+    gradle
+    home-manager
+    (builtins.getFlake "/etc/nixos/drift").packages.${pkgs.system}.default
+    gcc
+    gnumake
+      ];
 
 
   # Fonts
@@ -116,9 +116,15 @@
     dates = "weekly";
     options = "--delete-older-than 7d";
     };
+
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
   
   system.copySystemConfiguration = true;
 
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.05";
+  
+  home-manager.users.zed = import /etc/nixos/home.nix;
   
 }
+

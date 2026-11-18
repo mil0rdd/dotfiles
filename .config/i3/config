@@ -24,7 +24,7 @@ set $ws1    "1:   Terminal "
 set $ws2    "2:   Code "
 set $ws3    "3: 󰈹 Librewolf "
 set $ws4    "4: 󰍳 Minecraft"
-set $ws5    "5"
+set $ws5    "5: 󰝚 Music"
 set $ws6    "6"
 set $ws7    "7"
 set $ws8    "8"
@@ -57,7 +57,7 @@ popup_during_fullscreen smart
 
 # start a terminal
 set $terminal kitty
-bindsym $mod+Return workspace $ws1; exec --no-startup-id $terminal
+bindsym $mod+Return exec --no-startup-id $terminal
 
 # kill focused window
 bindsym $mod+Shift+q kill
@@ -129,7 +129,7 @@ bindsym $mod+Shift+s sticky toggle
 bindsym $mod+d exec dmenu
 
 # launch librewolf
-bindsym $mod+Control+l exec librewolf
+bindsym $mod+Control+l workspace $ws3;exec librewolf
 
 # launch prismlauncher
 bindsym $mod+Control+m exec prismlauncher

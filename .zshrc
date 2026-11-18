@@ -9,12 +9,8 @@ if [[ -o interactive ]] && command -v fastfetch &>/dev/null; then
     fastfetch
 fi
 
-# Lines configured by zsh-newuser-install
-HISTFILE=~/.histfile
-HISTSIZE=1000
-SAVEHIST=1000
-setopt autocd nomatch
-bindkey -v
+
+
 # End of lines configured by zsh-newuser-install
 # The following lines were added by compinstall
 zstyle :compinstall filename '/home/zed/.zshrc'
@@ -26,8 +22,56 @@ compinit
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-alias la="ls -A"
+#Autocompletion
+    # History-based completion
+    bindkey '^[[A' history-search-backward
+    bindkey '^[[B' history-search-forward
+
+    # Better Tab behavior
+    bindkey '^I' expand-or-complete
+
+    # Completion menu navigation
+    autoload -Uz compinit
+    compinit
+
+    zstyle ':completion:*' menu select
+
+    zstyle ':completion:*' matcher-list \
+      'm:{a-zA-Z}={A-Za-z}' \
+      'r:|[._-]=* r:|=*'
+
+    zstyle ':completion:*' verbose yes
+    zstyle ':completion:*:descriptions' format '%B%d%b'
+    zstyle ':completion:*:warnings' format '%F{red}No matches%f'
+
+    source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+    source ~/.zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+    source ~/.zsh/plugins/fzf-tab/fzf-tab.plugin.zsh
+
+    # Lines configured by zsh-newuser-install
+    HISTFILE=~/.histfile
+    HISTSIZE=5000
+    SAVEHIST=5000
+    setopt autocd nomatch
+    bindkey -v
+
+
+alias ls='eza --icons'
+alias la='eza -A --icons'
+alias ll='eza -l --icons'
+alias lla='eza -lA --icons'
+alias cat='bat'
 
 mkcd() {
   mkdir -p "$1" && cd "$1"
+}
+
+eval "$(zoxide init zsh --no-cmd)"
+z() {
+    __zoxide_z "$@" && ls
+}
+
+zi() {
+    __zoxide_zi "$@" && ls
 }

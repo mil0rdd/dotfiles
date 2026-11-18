@@ -1,0 +1,1 @@
+/home/zed/.config/home-manager/home.nix

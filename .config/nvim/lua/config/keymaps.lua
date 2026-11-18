@@ -16,8 +16,8 @@ map("v", "J", ":m '>+1<CR>gv=gv")
 map("v", "K", ":m '<-2<CR>gv=gv")
 
 -- Buffer tabs (Barbar).
-map("n", "<Tab>", "<cmd>BufferNext<CR>", { desc = "Next buffer" })
-map("n", "<S-Tab>", "<cmd>BufferPrevious<CR>", { desc = "Previous buffer" })
+map("n", "<leader>tl", "<cmd>BufferNext<CR>", { desc = "Next buffer" })
+map("n", "<leader>th", "<cmd>BufferPrevious<CR>", { desc = "Previous buffer" })
 map("n", "<leader>bd", "<cmd>BufferClose<CR>", { desc = "Close buffer" })
 map("n", "<leader>1", "<cmd>BufferGoto 1<CR>")
 map("n", "<leader>2", "<cmd>BufferGoto 2<CR>")
@@ -28,6 +28,8 @@ map("n", "<leader>e", "<cmd>NvimTreeToggle<CR>",
   { desc = "Toggle file explorer" })
 
 -- Integrated terminal.
+map("n", "<Tab>", "<cmd>ToggleTerm<CR>",
+  { desc = "Toggle terminal" })
 map("n", "<leader>tt", "<cmd>ToggleTerm<CR>",
   { desc = "Toggle terminal" })
 map("n", "<leader>tf", "<cmd>ToggleTerm direction=float<CR>",

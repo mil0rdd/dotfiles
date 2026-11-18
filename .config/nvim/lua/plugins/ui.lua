@@ -1,6 +1,5 @@
 
 return {
-  -- VS Code-style directory tree.
   {
     "nvim-tree/nvim-tree.lua",
     version = "*",
