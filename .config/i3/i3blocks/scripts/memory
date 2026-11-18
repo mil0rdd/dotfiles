@@ -1,0 +1,9 @@
+
+#!/usr/bin/env bash
+
+MEM=$(free | awk '/Mem:/ {
+    printf "%d", $3/$2 * 100
+}')
+
+echo " ${MEM}%"
+

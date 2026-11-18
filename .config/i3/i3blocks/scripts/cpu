@@ -1,0 +1,9 @@
+
+#!/usr/bin/env bash
+
+CPU=$(top -bn1 | awk '/Cpu\(s\)/ {
+    print int(100 - $8)
+}')
+
+echo " ${CPU}%"
+

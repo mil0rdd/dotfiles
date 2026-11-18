@@ -1,0 +1,35 @@
+# ==========================================
+# i3blocks — Clean Nord-inspired status bar
+# ==========================================
+
+command=./scripts/$BLOCK_NAME
+separator=true
+separator_block_width=12
+markup=pango
+
+# Colors
+[volume]
+color=#88c0d0
+interval=1
+signal=10
+
+[cpu]
+color=#81a1c1
+interval=3
+
+[memory]
+color=#b48ead
+interval=5
+
+[battery]
+color=#a3be8c
+interval=30
+
+[network]
+color=#ebcb8b
+interval=5
+
+[datetime]
+color=#88c0d0
+interval=1
+

@@ -1,8 +1,4 @@
-# Oxide theme
-# Author: Diki Ananta <diki1aap@gmail.com>
-# Repository: https://github.com/dikiaap/dotfiles
-# License: MIT
-# i3 config file (v4)
+# i3 config file
 
 # font for window titles and bar
 font pango:FiraCode Nerd Font 16
@@ -17,7 +13,7 @@ set $up     k
 set $right  l
 
 # set locker
-set $locker ~/.config/scripts/lock
+set $locker ./scripts/lock
 
 # define names for workspaces
 set $ws1    "1:   Terminal "
@@ -215,7 +211,7 @@ client.background       #212121
 
 # start i3bar to display a workspace bar
     bar {
-    status_command i3blocks -c ~/.config/i3blocks/config
+    status_command i3blocks -c ./i3blocks/config
 
     position top
     height 30
@@ -240,5 +236,5 @@ exec_always --no-startup-id xautolock -time 10 -locker $locker
 exec_always --no-startup-id nm-applet
 exec_always --no-startup-id pulseaudio --start
 exec_always --no-startup-id lxpolkit
-exec_always --no-startup-id feh --bg-fill ~/Pictures/.wallpaper.png
+exec_always --no-startup-id feh --bg-fill ./.wallpaper.png
 exec_always --no-startup-id picom
