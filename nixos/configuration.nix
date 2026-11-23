@@ -95,6 +95,7 @@
     (builtins.getFlake "/etc/nixos/drift").packages.${pkgs.system}.default
     gcc
     gnumake
+    flameshot
       ];
 
 
