@@ -16,12 +16,23 @@ map("v", "J", ":m '>+1<CR>gv=gv")
 map("v", "K", ":m '<-2<CR>gv=gv")
 
 -- Buffer tabs (Barbar).
-map("n", "<leader>tl", "<cmd>BufferNext<CR>", { desc = "Next buffer" })
-map("n", "<leader>th", "<cmd>BufferPrevious<CR>", { desc = "Previous buffer" })
-map("n", "<leader>bd", "<cmd>BufferClose<CR>", { desc = "Close buffer" })
-map("n", "<leader>1", "<cmd>BufferGoto 1<CR>")
-map("n", "<leader>2", "<cmd>BufferGoto 2<CR>")
-map("n", "<leader>3", "<cmd>BufferGoto 3<CR>")
+map("n", "<Tab>l", "<cmd>BufferNext<CR>", { desc = "Next buffer" })
+map("n", "<Tab><Tab>", "<cmd>BufferNext<CR>", { desc = "Next buffer" })
+map("n", "<Tab>h", "<cmd>BufferPrevious<CR>", { desc = "Previous buffer" })
+map("n", "<Tab>1", "<cmd>BufferGoto 1<CR>")
+map("n", "<Tab>&", "<cmd>BufferGoto 1<CR>")
+map("n", "<Tab>2", "<cmd>BufferGoto 2<CR>")
+map("n", "<Tab>é", "<cmd>BufferGoto 2<CR>")
+map("n", "<Tab>3", "<cmd>BufferGoto 3<CR>")
+map("n", "<Tab>\"", "<cmd>BufferGoto 3<CR>")
+map("n", "<Tab>4", "<cmd>BufferGoto 4<CR>")
+map("n", "<Tab>'", "<cmd>BufferGoto 4<CR>")
+map("n", "<Tab>5", "<cmd>BufferGoto 5<CR>")
+map("n", "<Tab>(", "<cmd>BufferGoto 5<CR>")
+map("n", "<Tab>6", "<cmd>BufferGoto 6<CR>")
+map("n", "<Tab>-", "<cmd>BufferGoto 6<CR>")
+
+
 
 -- File explorer.
 map("n", "<leader>e", "<cmd>NvimTreeToggle<CR>",
