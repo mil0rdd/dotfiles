@@ -13,7 +13,7 @@ set $up     k
 set $right  l
 
 # set locker
-set $locker ./scripts/lock
+set $locker .config/i3/i3blocks/scripts/lock
 
 # define names for workspaces
 set $ws1    "1:   Terminal "
@@ -125,7 +125,7 @@ bindsym $mod+Shift+s sticky toggle
 bindsym $mod+d exec dmenu
 
 # launch librewolf
-bindsym $mod+Control+l workspace $ws3;exec librewolf
+bindsym $mod+Control+l exec librewolf
 
 # launch prismlauncher
 bindsym $mod+Control+m exec prismlauncher
@@ -211,7 +211,7 @@ client.background       #212121
 
 # start i3bar to display a workspace bar
     bar {
-    status_command i3blocks -c ./i3blocks/config
+    status_command i3blocks -c ~/.config/i3/i3blocks/config
 
     position top
     height 30
@@ -236,5 +236,5 @@ exec_always --no-startup-id xautolock -time 10 -locker $locker
 exec_always --no-startup-id nm-applet
 exec_always --no-startup-id pulseaudio --start
 exec_always --no-startup-id lxpolkit
-exec_always --no-startup-id feh --bg-fill ./.wallpaper.png
+exec_always --no-startup-id feh --bg-fill ~/.config/i3/.wallpaper.png
 exec_always --no-startup-id picom
