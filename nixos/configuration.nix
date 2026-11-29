@@ -60,6 +60,17 @@
         xclip#clipboard
      ];
     };
+
+    displayManager.lightdm.greeters.mini = {
+        enable = true;
+        user = "your-username";
+           extraConfig = ''
+               [greeter]
+               show-password-label = false
+               [greeter-theme]
+               background-image = ""
+               '';
+    };
   };
   # Enable networking
   time.timeZone = "Europe/Paris";
