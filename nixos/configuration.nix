@@ -63,7 +63,7 @@
 
     displayManager.lightdm.greeters.mini = {
         enable = true;
-        user = "your-username";
+        user = "zed";
            extraConfig = ''
                [greeter]
                show-password-label = false
