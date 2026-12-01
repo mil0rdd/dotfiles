@@ -68,7 +68,7 @@
                [greeter]
                show-password-label = false
                [greeter-theme]
-               background-image = ""
+               background-image = "/etc/nixos/.wallpaper.webp"
                '';
     };
   };
@@ -107,6 +107,7 @@
     gcc
     gnumake
     flameshot
+    file
       ];
 
 
