@@ -98,7 +98,6 @@
     openjdk25
     rustup
     feh
-    kdePackages.dolphin
     wine
     maven
     gradle
@@ -108,6 +107,8 @@
     gnumake
     flameshot
     file
+    busybox
+    ffmpeg
       ];
 
 
