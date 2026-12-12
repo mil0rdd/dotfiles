@@ -1,4 +1,5 @@
 # i3 config file
+
 # font for window titles and bar
 font pango:FiraCode Nerd Font 16
 
@@ -44,8 +45,8 @@ hide_edge_borders none
 
 # window gaps
 smart_gaps off
-gaps inner 16
-gaps outer 6
+gaps inner 8
+gaps outer 2
 
 # set popups during fullscreen mode
 popup_during_fullscreen smart
@@ -201,29 +202,29 @@ for_window [window_role="task_dialog"]              floating enable
 for_window [title="Preferences$"]                   floating enable
 
 # class                 border  backgr. text    indicator child_border
-client.focused          #458588 #458588 #EBDBB2 #D5C4A1   #458588
-client.focused_inactive #3C3836 #3C3836 #A89984 #504945   #504945
-client.unfocused        #282828 #282828 #A89984 #504945   #3C3836
-client.urgent           #CC241D #CC241D #FBF1C7 #CC241D   #CC241D
-client.placeholder      #282828 #1D2021 #EBDBB2 #282828   #3C3836
-client.background       #1D2021
+client.focused          #2b83a6 #2b83a6 #ffffff #dddddd   #2b83a6
+client.focused_inactive #212121 #212121 #86888c #292d2e   #5a5a5a
+client.unfocused        #212121 #212121 #86888c #292d2e   #5a5a5a
+client.urgent           #d64e4e #d64e4e #ffffff #d64e4e   #d64e4e
+client.placeholder      #212121 #0c0c0c #ffffff #212121   #262626
+client.background       #212121
 
 # start i3bar to display a workspace bar
-bar {
+    bar {
     status_command i3blocks -c ~/.config/i3/i3blocks/config
 
     position top
     height 30
 
     colors {
-        background #282828
-        statusline #EBDBB2
-        separator  #665C54
+        background #2e3440
+        statusline #d8dee9
+        separator  #4c566a
 
-        focused_workspace  #282828 #458588 #EBDBB2
-        active_workspace   #282828 #504945 #D5C4A1
-        inactive_workspace #282828 #3C3836 #A89984
-        urgent_workspace   #CC241D #CC241D #FBF1C7
+        focused_workspace  #2e3440 #5e81ac #eceff4
+        active_workspace   #2e3440 #434c5e #d8dee9
+        inactive_workspace #2e3440 #2e3440 #616e88
+        urgent_workspace   #bf616a #bf616a #eceff4
     }
 }
 
@@ -235,5 +236,5 @@ exec_always --no-startup-id xautolock -time 10 -locker $locker
 exec_always --no-startup-id nm-applet
 exec_always --no-startup-id pulseaudio --start
 exec_always --no-startup-id lxpolkit
-exec_always --no-startup-id feh --bg-fill ~/.config/i3/.wallpaper.webp
+exec_always --no-startup-id feh --bg-fill ~/.config/i3/.wallpaper.png
 exec_always --no-startup-id picom
