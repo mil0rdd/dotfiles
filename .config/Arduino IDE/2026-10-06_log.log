@@ -1,0 +1,173 @@
+2026-10-06 09:41:56 Arduino IDE 2.3.7
+2026-10-06 09:41:56 Checking for frontend application configuration customizations. Module path: /nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js, destination 'package.json': /nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/package.json
+2026-10-06 09:41:57 Setting 'theia.frontend.config.appVersion' application configuration value to: "2.3.7" (type of string)
+2026-10-06 09:41:57 Setting 'theia.frontend.config.cliVersion' application configuration value to: "1.3.1" (type of string)
+2026-10-06 09:41:57 Setting 'theia.frontend.config.buildDate' application configuration value to: "2025-12-17T16:01:58.874Z" (type of string)
+2026-10-06 09:41:57 Frontend application configuration after modifications: {"applicationName":"Arduino IDE","defaultTheme":{"light":"arduino-theme","dark":"arduino-theme-dark"},"defaultIconTheme":"none","electron":{"windowOptions":{},"showWindowEarly":true,"splashScreenOptions":{},"uriScheme":"arduino-ide"},"defaultLocale":"","validatePreferencesSchema":false,"reloadOnReconnect":true,"uriScheme":"theia","preferences":{"window.title":"${rootName}${activeEditorShort}${appName}","files.autoSave":"afterDelay","editor.minimap.enabled":false,"editor.tabSize":2,"editor.scrollBeyondLastLine":false,"editor.quickSuggestions":{"other":false,"comments":false,"strings":false},"editor.maxTokenizationLineLength":500,"editor.bracketPairColorization.enabled":false,"breadcrumbs.enabled":false,"workbench.tree.renderIndentGuides":"none","explorer.compactFolders":false},"appVersion":"2.3.7","cliVersion":"1.3.1","buildDate":"2025-12-17T16:01:58.874Z"}
+2026-10-06 09:41:57 Starting backend process. PID: 3278
+2026-10-06 09:41:57 Showing main window early
+2026-10-06 09:41:58 Using browser-only version of superagent in non-browser environment
+2026-10-06 09:41:58 Configuration directory URI: 'file:///home/zed/.arduinoIDE'
+2026-10-06 09:41:58 Configuring to accept webviews on '^.+\.webview\..+$' hostname.
+2026-10-06 09:41:58 2026-10-06T07:41:58.370Z root WARN Backend u.initialize took longer than the expected maximum 50 milliseconds: 51.1 ms [Finished 1.157 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.370Z root INFO Backend Object.initialize: 48.7 ms [Finished 1.157 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.370Z root INFO Backend a.initialize: 1.6 ms [Finished 1.157 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.370Z root INFO Backend a.initialize: 1.2 ms [Finished 1.157 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.370Z root INFO Backend u.initialize: 1.7 ms [Finished 1.158 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.374Z root WARN Backend l.initialize took longer than the expected maximum 50 milliseconds: 50.7 ms [Finished 1.159 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.388Z root INFO configured all backend app contributions
+2026-10-06 09:41:58 2026-10-06T07:41:58.388Z root INFO Backend l.onStart: 2.4 ms [Finished 1.178 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.389Z root INFO Backend d.onStart: 0.1 ms [Finished 1.178 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.390Z root INFO Backend a.onStart: 0.5 ms [Finished 1.178 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.390Z config INFO >>> Initializing CLI configuration...
+2026-10-06 09:41:58 2026-10-06T07:41:58.390Z root INFO Backend x.onStart: 0.5 ms [Finished 1.179 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.390Z config INFO Loading CLI configuration from /home/zed/.arduinoIDE/arduino-cli.yaml...
+2026-10-06 09:41:58 2026-10-06T07:41:58.391Z daemon INFO Starting daemon from /nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/resources/arduino-cli...
+2026-10-06 09:41:58 2026-10-06T07:41:58.391Z root INFO Backend w.onStart: 0.6 ms [Finished 1.180 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.391Z discovery-log INFO start
+2026-10-06 09:41:58 2026-10-06T07:41:58.391Z discovery-log INFO start new deferred
+2026-10-06 09:41:58 2026-10-06T07:41:58.391Z root INFO Backend v.onStart: 0.5 ms [Finished 1.180 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.391Z root INFO Backend a.onStart: 0.2 ms [Finished 1.181 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.397Z root INFO Theia app listening on http://127.0.0.1:41533.
+2026-10-06 09:41:58 2026-10-06T07:41:58.397Z root INFO Finished starting backend application: 6.3 ms [Finished 1.187 s after backend start]
+2026-10-06 09:41:58 Error: node-loader:
+Error: libxkbfile.so.1: cannot open shared object file: No such file or directory
+    at 95585 (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:8:1529793)
+    at __webpack_require__ (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:8:1985395)
+    at o._init (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:5:1319333)
+    at o.onDidChangeKeyboardLayout (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:5:1319683)
+    at t.onDidChangeKeyboardLayout (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:5:1320061)
+    at a.onStart (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:2:205197)
+    at A.startContributions (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:8:1599599)
+    at Object.handler (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:2:1217741)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-10-06 09:41:58 2026-10-06T07:41:58.399Z root WARN The local plugin referenced by local-dir:/home/zed/.arduinoIDE/plugins does not exist.
+2026-10-06 09:41:58 2026-10-06T07:41:58.399Z root WARN The local plugin referenced by local-dir:/home/zed/.arduinoIDE/deployedPlugins does not exist.
+2026-10-06 09:41:58 2026-10-06T07:41:58.428Z config INFO Loaded CLI configuration: {"board_manager":{"additional_urls":[]}}
+2026-10-06 09:41:58 2026-10-06T07:41:58.428Z config INFO Loading fallback CLI configuration to get 'directories.data' and 'directories.user'
+2026-10-06 09:41:58 2026-10-06T07:41:58.501Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="arduino-cli version 1.3.1"
+time="2026-10-06T09:41:58+02:00" level=info msg="Using config file: /home/zed/.arduinoIDE/arduino-cli.yaml"
+time="2026-10-06T09:41:58+02:00" level=info msg="Executing `arduino-cli daemon`"
+Daemon is now listening on 127.0.0.1:40295
+{"IP":"127.0.0.1","Port":"40295"}
+2026-10-06 09:41:58 2026-10-06T07:41:58.501Z daemon INFO Daemon is running.
+2026-10-06 09:41:58 2026-10-06T07:41:58.523Z config INFO Loaded fallback CLI configuration: {"directories":{"user":"/home/zed/Arduino","data":"/home/zed/.arduino15"}}
+2026-10-06 09:41:58 2026-10-06T07:41:58.523Z config INFO Merged CLI configuration with the fallback: {"directories":{"user":"/home/zed/Arduino","data":"/home/zed/.arduino15"},"board_manager":{"additional_urls":[]}}
+2026-10-06 09:41:58 2026-10-06T07:41:58.523Z config INFO Loaded the CLI configuration.
+2026-10-06 09:41:58 2026-10-06T07:41:58.529Z config INFO Mapped the CLI configuration: {"dataDirUri":"file:///home/zed/.arduino15","sketchDirUri":"file:///home/zed/Arduino","additionalUrls":[],"network":"none","locale":"en"}
+2026-10-06 09:41:58 2026-10-06T07:41:58.529Z config INFO Validating the CLI configuration...
+2026-10-06 09:41:58 2026-10-06T07:41:58.546Z config INFO The CLI config is valid.
+2026-10-06 09:41:58 2026-10-06T07:41:58.547Z config INFO <<< Initialized the CLI configuration.
+2026-10-06 09:41:58 2026-10-06T07:41:58.588Z root INFO Resolve plugins list: 195.5 ms [Finished 1.377 s after backend start]
+2026-10-06 09:41:58 2026-10-06T07:41:58.599Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Checking signature" index=/home/zed/.arduino15/package_index.json signatureFile=/home/zed/.arduino15/package_index.json.sig trusted=true
+2026-10-06 09:41:58 2026-10-06T07:41:58.602Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Loading hardware from: /home/zed/.arduino15/packages"
+2026-10-06 09:41:58 2026-10-06T07:41:58.605Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Loading package arduino from: /home/zed/.arduino15/packages/arduino/hardware"
+2026-10-06 09:41:58 2026-10-06T07:41:58.609Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Missing signature file" index=/home/zed/.arduino15/packages/arduino/hardware/avr/1.8.8/installed.json
+2026-10-06 09:41:58 2026-10-06T07:41:58.615Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Adding monitor tool" protocol=serial tool="builtin:serial-monitor"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded platform" platform="arduino:avr@1.8.8"
+time="2026-10-06T09:41:58+02:00" level=info msg="Checking existence of 'tools' path: /home/zed/.arduino15/packages/arduino/tools"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loading tools from dir: /home/zed/.arduino15/packages/arduino/tools"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="arduino:arduinoOTA@1.3.0"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="arduino:avr-gcc@7.3.0-atmel3.6.1-arduino7"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="arduino:avrdude@8.0.0-arduino1"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loading package builtin from: /home/zed/.arduino15/packages/builtin"
+time="2026-10-06T09:41:58+02:00" level=info msg="Checking existence of 'tools' path: /home/zed/.arduino15/packages/builtin/tools"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loading tools from dir: /home/zed/.arduino15/packages/builtin/tools"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="builtin:ctags@5.8-arduino11"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="builtin:dfu-discovery@0.1.2"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="builtin:mdns-discovery@1.1.0"
+2026-10-06 09:41:58 2026-10-06T07:41:58.617Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="builtin:serial-discovery@1.5.2"
+time="2026-10-06T09:41:58+02:00" level=info msg="Loaded tool" tool="builtin:serial-monitor@0.15.0"
+2026-10-06 09:41:58 2026-10-06T07:41:58.641Z daemon INFO time="2026-10-06T09:41:58+02:00" level=info msg="Adding libraries dir" dir=/home/zed/.arduino15/packages/arduino/hardware/avr/1.8.8/libraries isSingleLibrary=false location=platform
+time="2026-10-06T09:41:58+02:00" level=info msg="Loading libraries index file" index=/home/zed/.arduino15/library_index.json
+2026-10-06 09:41:59 2026-10-06T07:41:59.452Z daemon INFO time="2026-10-06T09:41:59+02:00" level=info msg="Adding libraries dir" dir=/home/zed/.arduino15/libraries isSingleLibrary=false location=ide
+time="2026-10-06T09:41:59+02:00" level=info msg="Adding libraries dir" dir=/home/zed/Arduino/libraries isSingleLibrary=false location=user
+2026-10-06 09:41:59 2026-10-06T07:41:59.486Z discovery-log INFO start resolved watching
+2026-10-06 09:41:59 2026-10-06T07:41:59.663Z root INFO Deploy plugins list: 1271.5 ms [Finished 2.453 s after backend start]
+2026-10-06 09:41:59 2026-10-06T07:41:59.981Z root INFO creating connection for 1
+2026-10-06 09:42:01 Stored workspaces roots: 
+2026-10-06 09:43:09 Arduino IDE 2.3.7
+2026-10-06 09:43:09 Checking for frontend application configuration customizations. Module path: /nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js, destination 'package.json': /nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/package.json
+2026-10-06 09:43:09 Setting 'theia.frontend.config.appVersion' application configuration value to: "2.3.7" (type of string)
+2026-10-06 09:43:09 Setting 'theia.frontend.config.cliVersion' application configuration value to: "1.3.1" (type of string)
+2026-10-06 09:43:09 Setting 'theia.frontend.config.buildDate' application configuration value to: "2025-12-17T16:01:58.874Z" (type of string)
+2026-10-06 09:43:09 Frontend application configuration after modifications: {"applicationName":"Arduino IDE","defaultTheme":{"light":"arduino-theme","dark":"arduino-theme-dark"},"defaultIconTheme":"none","electron":{"windowOptions":{},"showWindowEarly":true,"splashScreenOptions":{},"uriScheme":"arduino-ide"},"defaultLocale":"","validatePreferencesSchema":false,"reloadOnReconnect":true,"uriScheme":"theia","preferences":{"window.title":"${rootName}${activeEditorShort}${appName}","files.autoSave":"afterDelay","editor.minimap.enabled":false,"editor.tabSize":2,"editor.scrollBeyondLastLine":false,"editor.quickSuggestions":{"other":false,"comments":false,"strings":false},"editor.maxTokenizationLineLength":500,"editor.bracketPairColorization.enabled":false,"breadcrumbs.enabled":false,"workbench.tree.renderIndentGuides":"none","explorer.compactFolders":false},"appVersion":"2.3.7","cliVersion":"1.3.1","buildDate":"2025-12-17T16:01:58.874Z"}
+2026-10-06 09:43:09 Starting backend process. PID: 3457
+2026-10-06 09:43:10 Showing main window early
+2026-10-06 09:43:11 Using browser-only version of superagent in non-browser environment
+2026-10-06 09:43:11 Configuration directory URI: 'file:///home/zed/.arduinoIDE'
+2026-10-06 09:43:11 Configuring to accept webviews on '^.+\.webview\..+$' hostname.
+2026-10-06 09:43:11 2026-10-06T07:43:11.575Z root WARN Backend u.initialize took longer than the expected maximum 50 milliseconds: 178.8 ms [Finished 1.638 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.575Z root WARN Backend Object.initialize took longer than the expected maximum 50 milliseconds: 173.6 ms [Finished 1.638 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.576Z root INFO Backend a.initialize: 4.3 ms [Finished 1.638 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.576Z root INFO Backend a.initialize: 3.5 ms [Finished 1.638 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.576Z root INFO Backend u.initialize: 4.0 ms [Finished 1.639 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.581Z root WARN Backend l.initialize took longer than the expected maximum 50 milliseconds: 176.5 ms [Finished 1.641 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.598Z root INFO configured all backend app contributions
+2026-10-06 09:43:11 2026-10-06T07:43:11.599Z root INFO Backend l.onStart: 2.4 ms [Finished 1.664 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.600Z root INFO Backend d.onStart: 0.2 ms [Finished 1.665 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.602Z root INFO Backend a.onStart: 0.8 ms [Finished 1.665 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z config INFO >>> Initializing CLI configuration...
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z root INFO Backend x.onStart: 1.0 ms [Finished 1.667 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z config INFO Loading CLI configuration from /home/zed/.arduinoIDE/arduino-cli.yaml...
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z daemon INFO Starting daemon from /nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/resources/arduino-cli...
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z root INFO Backend w.onStart: 1.1 ms [Finished 1.668 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z discovery-log INFO start
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z discovery-log INFO start new deferred
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z root INFO Backend v.onStart: 0.7 ms [Finished 1.669 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.603Z root INFO Backend a.onStart: 0.2 ms [Finished 1.669 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.612Z root INFO Theia app listening on http://127.0.0.1:39165.
+2026-10-06 09:43:11 2026-10-06T07:43:11.612Z root INFO Finished starting backend application: 8.4 ms [Finished 1.678 s after backend start]
+2026-10-06 09:43:11 Error: node-loader:
+Error: libxkbfile.so.1: cannot open shared object file: No such file or directory
+    at 95585 (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:8:1529793)
+    at __webpack_require__ (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:8:1985395)
+    at o._init (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:5:1319333)
+    at o.onDidChangeKeyboardLayout (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:5:1319683)
+    at t.onDidChangeKeyboardLayout (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:5:1320061)
+    at a.onStart (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:2:205197)
+    at A.startContributions (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:8:1599599)
+    at Object.handler (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/electron-main.js:2:1217741)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-10-06 09:43:11 2026-10-06T07:43:11.614Z root WARN The local plugin referenced by local-dir:/home/zed/.arduinoIDE/plugins does not exist.
+2026-10-06 09:43:11 2026-10-06T07:43:11.614Z root WARN The local plugin referenced by local-dir:/home/zed/.arduinoIDE/deployedPlugins does not exist.
+2026-10-06 09:43:11 2026-10-06T07:43:11.658Z config INFO Loaded CLI configuration: {"board_manager":{"additional_urls":[]}}
+2026-10-06 09:43:11 2026-10-06T07:43:11.658Z config INFO Loading fallback CLI configuration to get 'directories.data' and 'directories.user'
+2026-10-06 09:43:11 2026-10-06T07:43:11.704Z config ERROR Failed to initialize the CLI configuration. SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at x.getFallbackCliConfig (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/main.js:2:1050305)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async x.loadCliConfig (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/main.js:2:1049720)
+    at async x.initConfig (/nix/store/yihq4pwjz6i4dan4d4srvn1vvlszlq33-arduino-ide-2.3.7-extracted/resources/app/lib/backend/main.js:2:1048169)
+2026-10-06 09:43:11 2026-10-06T07:43:11.791Z daemon INFO time="2026-10-06T09:43:11+02:00" level=info msg="arduino-cli version 1.3.1"
+time="2026-10-06T09:43:11+02:00" level=info msg="Using config file: /home/zed/.arduinoIDE/arduino-cli.yaml"
+time="2026-10-06T09:43:11+02:00" level=info msg="Executing `arduino-cli daemon`"
+Daemon is now listening on 127.0.0.1:45353
+{"IP":"127.0.0.1","Port":"45353"}
+2026-10-06 09:43:11 2026-10-06T07:43:11.791Z daemon INFO Daemon is running.
+2026-10-06 09:43:11 2026-10-06T07:43:11.931Z root INFO Resolve plugins list: 323.5 ms [Finished 1.997 s after backend start]
+2026-10-06 09:43:11 2026-10-06T07:43:11.946Z daemon INFO time="2026-10-06T09:43:11+02:00" level=info msg="Checking signature" index=/home/zed/.arduino15/package_index.json signatureFile=/home/zed/.arduino15/package_index.json.sig trusted=true
+2026-10-06 09:43:11 2026-10-06T07:43:11.949Z daemon INFO time="2026-10-06T09:43:11+02:00" level=info msg="Loading hardware from: /home/zed/.arduino15/packages"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loading package arduino from: /home/zed/.arduino15/packages/arduino/hardware"
+2026-10-06 09:43:11 2026-10-06T07:43:11.950Z daemon INFO time="2026-10-06T09:43:11+02:00" level=info msg="Missing signature file" index=/home/zed/.arduino15/packages/arduino/hardware/avr/1.8.8/installed.json
+2026-10-06 09:43:11 2026-10-06T07:43:11.955Z daemon INFO time="2026-10-06T09:43:11+02:00" level=info msg="Adding monitor tool" protocol=serial tool="builtin:serial-monitor"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded platform" platform="arduino:avr@1.8.8"
+time="2026-10-06T09:43:11+02:00" level=info msg="Checking existence of 'tools' path: /home/zed/.arduino15/packages/arduino/tools"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loading tools from dir: /home/zed/.arduino15/packages/arduino/tools"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="arduino:arduinoOTA@1.3.0"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="arduino:avr-gcc@7.3.0-atmel3.6.1-arduino7"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="arduino:avrdude@8.0.0-arduino1"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loading package builtin from: /home/zed/.arduino15/packages/builtin"
+time="2026-10-06T09:43:11+02:00" level=info msg="Checking existence of 'tools' path: /home/zed/.arduino15/packages/builtin/tools"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loading tools from dir: /home/zed/.arduino15/packages/builtin/tools"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="builtin:ctags@5.8-arduino11"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="builtin:dfu-discovery@0.1.2"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="builtin:mdns-discovery@1.1.0"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="builtin:serial-discovery@1.5.2"
+time="2026-10-06T09:43:11+02:00" level=info msg="Loaded tool" tool="builtin:serial-monitor@0.15.0"
+2026-10-06 09:43:11 2026-10-06T07:43:11.978Z daemon INFO time="2026-10-06T09:43:11+02:00" level=info msg="Adding libraries dir" dir=/home/zed/.arduino15/packages/arduino/hardware/avr/1.8.8/libraries isSingleLibrary=false location=platform
+time="2026-10-06T09:43:11+02:00" level=info msg="Loading libraries index file" index=/home/zed/.arduino15/library_index.json
+2026-10-06 09:43:12 2026-10-06T07:43:12.736Z daemon INFO time="2026-10-06T09:43:12+02:00" level=info msg="Adding libraries dir" dir=/home/zed/.arduino15/libraries isSingleLibrary=false location=ide
+time="2026-10-06T09:43:12+02:00" level=info msg="Adding libraries dir" dir=/home/zed/Arduino/libraries isSingleLibrary=false location=user
+2026-10-06 09:43:12 Stored workspaces roots: 
+2026-10-06 09:43:12 No sketches were scheduled for deletion.

@@ -1,0 +1,15 @@
+[Desktops]
+Id_1=545f17f7-8a1d-40b9-90c6-7c0f5a84aa1c
+Number=1
+Rows=1
+
+[Tiling][545f17f7-8a1d-40b9-90c6-7c0f5a84aa1c][f48a69d9-ae56-4301-8ee9-bdb8fb08443d]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Xwayland]
+Scale=1.85
+
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze

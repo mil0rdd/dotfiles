@@ -1,0 +1,9 @@
+2026/10/23-13:36:28.448 141c Reusing MANIFEST /home/zed/.config/Deezer/Local Storage/leveldb/MANIFEST-000001
+2026/10/23-13:36:28.460 141c Recovering log #3
+2026/10/23-13:36:28.461 141c Reusing old log /home/zed/.config/Deezer/Local Storage/leveldb/000003.log 
+2026/10/23-14:41:33.325 1419 Level-0 table #5: started
+2026/10/23-14:41:33.346 1419 Level-0 table #5: 8608 bytes OK
+2026/10/23-14:41:33.360 1419 Delete type=0 #3
+2026/10/25-10:34:45.167 1419 Level-0 table #7: started
+2026/10/25-10:34:45.185 1419 Level-0 table #7: 6847 bytes OK
+2026/10/25-10:34:45.207 1419 Delete type=0 #4
