@@ -92,23 +92,14 @@
 
   # Install requested packages
   environment.systemPackages = with pkgs; [
-    kitty
-    libreoffice
-    gimp
-    openjdk25
-    rustup
-    feh
     wine
-    maven
-    gradle
     home-manager
-    (builtins.getFlake "/etc/nixos/drift").packages.${pkgs.system}.default
     gcc
     gnumake
-    flameshot
     file
     busybox
     ffmpeg
+    (builtins.getFlake "/etc/nixos/drift").packages.${pkgs.system}.default
       ];
 
 
