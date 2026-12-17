@@ -62,6 +62,11 @@ alias la='eza -A --icons'
 alias ll='eza -l --icons'
 alias lla='eza -lA --icons'
 alias cat='bat'
+alias gs='git status'
+alias gl='git log'
+alias ga='git add'
+alias gc='git commit'
+alias gp='git push'
 
 mkcd() {
   mkdir -p "$1" && cd "$1"
