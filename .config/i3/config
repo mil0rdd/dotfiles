@@ -1,6 +1,6 @@
 # i3 config file
 # font for window titles and bar
-font pango:FiraCode Nerd Font 16
+font pango:FiraCode Nerd Font 10
 
 # use win key
 set $mod Mod4
@@ -15,11 +15,11 @@ set $right  l
 set $locker .config/i3/i3blocks/scripts/lock
 
 # define names for workspaces
-set $ws1    " "
-set $ws2    " "
-set $ws3    "󰈹 "
-set $ws4    "󰍳 "
-set $ws5    "󰝚 "
+set $ws1    "1"
+set $ws2    "2"
+set $ws3    "3"
+set $ws4    "4"
+set $ws5    "5"
 set $ws6    "6"
 set $ws7    "7"
 set $ws8    "8"
@@ -213,7 +213,7 @@ bar {
     status_command i3blocks -c ~/.config/i3/i3blocks/config
 
     position top
-    height 30
+    height 20
 
     colors {
         background #282828
@@ -237,3 +237,5 @@ exec_always --no-startup-id pulseaudio --start
 exec_always --no-startup-id lxpolkit
 exec_always --no-startup-id feh --bg-fill ~/.config/i3/wallpaper.png
 exec_always --no-startup-id picom
+exec_always --no-startup-id setxkbmap -option caps:escape -option rshift:caps
+exec_always --no-startup-id xmodmap -e "keycode 62 = Caps_Lock"

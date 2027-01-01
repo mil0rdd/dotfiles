@@ -5,6 +5,7 @@
   ./hardware-configuration.nix
   <home-manager/nixos>
   ];
+
   
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -13,13 +14,13 @@
       enable = true;
       enable32Bit = true;
   };
-  
+
   # Enable SSH
   programs.ssh.startAgent = true;
 
   # Enable Zsh and set it as default
   programs.zsh = {
-  enable = true;
+  enable= true;
   enableAutosuggestions = true;
   interactiveShellInit = ''
     source ${pkgs.zsh-powerlevel10k}/share/zsh-powerlevel10k/powerlevel10k.zsh-theme
@@ -52,26 +53,29 @@
       enable = true;
       extraPackages = with pkgs; [
         dmenu #application launcher
-        i3blocks#status bar
-        i3lock-color#locker
-        pamixer#sound manager
-        xautolock#auto locker
-        brightnessctl#brightness manager
-        xclip#clipboard
+        i3blocks #status bar
+        i3lock-color #locker
+        pamixer #sound manager
+        xautolock #auto locker
+        brightnessctl #brightness manager
+        xclip #clipboard
+        feh
      ];
     };
 
-    displayManager.lightdm.greeters.mini = {
-        enable = true;
-        user = "zed";
-           extraConfig = ''
-               [greeter]
-               show-password-label = false
-               [greeter-theme]
-               background-image = "/etc/nixos/.wallpaper.webp"
-               '';
-    };
-  };
+#    displayManager.lightdm.greeters.mini = {
+#        enable = true;
+#       user = "zed";
+#           extraConfig = ''
+#               [greeter]
+#               show-password-label = false
+#               [greeter-theme]
+#               background-image = "/etc/nixos/.wallpaper.png"
+#               '';
+#    };
+displayManager.startx.enable = true;
+};
+
   # Enable networking
   time.timeZone = "Europe/Paris";
   networking.hostName = "nixos";
@@ -80,7 +84,10 @@
   # Set language and keyboard
   services.xserver.xkb = {
     layout = "fr";
+    variant = "";
+    options = "caps:escape";
   };
+
   i18n.defaultLocale = "en_US.UTF-8";
 
   # Open firewall port 53317 (TCP/UDP)
@@ -99,8 +106,12 @@
     file
     busybox
     ffmpeg
-    (builtins.getFlake "/etc/nixos/drift").packages.${pkgs.system}.default
+    xorg.xmodmap
       ];
+  
+nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem  [
+"discord"
+];
 
 
   # Fonts
@@ -122,12 +133,11 @@
     options = "--delete-older-than 7d";
     };
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   
   system.copySystemConfiguration = true;
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
   
   home-manager.users.zed = import /etc/nixos/home.nix;
   
